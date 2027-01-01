@@ -5,7 +5,7 @@ Connections between the LPC2148 (64-pin package) and each part of the SmartGate 
 ## 16x2 LCD (8-bit mode)
 
 | LCD pin | LPC2148 port|
-|---|---|---|
+|---|---|
 | RS | P0.16 | 
 | RW | GND (write only) |
 | EN | P0.17 | 
