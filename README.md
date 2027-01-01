@@ -187,7 +187,7 @@ The fixed password is for demonstration only and is not suitable for real securi
 
 ## Author
 
-**Sirikonda Sanjana** · Embedded Systems · 
+**Sirikonda Sanjana** · Embedded Systems project · 
 *Project:* SmartGate – Authorized Visitor Management System with Password-Protected RTC Configuration
 
 *Microcontroller:* ARM7 LPC2148
@@ -196,7 +196,7 @@ The fixed password is for demonstration only and is not suitable for real securi
 
 *Development Tools:* Keil µVision and Proteus
 
-*GitHub Profile:* https://github.com/SanjanaSirikonda
+*GitHub Profile:*[@Sanjana Sirikonda](https://github.com/SanjanaSirikonda)
 
 *Project Repository:* [SmartGate-Visitor-Management-System]
-[GitHub](https://github.com/YOUR-USERNAME)
+(https://github.com/SanjanaSirikonda/SMARTGATE-VISITOR-MANAGEMENT-SYSTEM)
