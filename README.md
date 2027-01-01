@@ -32,7 +32,7 @@ LPC2148 (ARM7) visitor management system in Embedded C. Validates visitor IDs fr
 ---
 
 
-## 📌 Overview
+# 📌 Overview
 
 SmartGate is a standalone visitor management system built on the **ARM7 LPC2148** in register-level **Embedded C**. A visitor types a four-digit ID on a keypad, the system checks it against a list stored in Flash, and the entry or exit is recorded with the time from the on-chip RTC.
 
