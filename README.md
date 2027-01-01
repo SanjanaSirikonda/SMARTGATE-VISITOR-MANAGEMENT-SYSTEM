@@ -74,18 +74,28 @@ It runs without a PC. The LCD shows the clock, messages and number of visitors i
 
 In the input screens, `*` deletes the last digit. An unfinished entry closes after 60 seconds.
 
-**UART log format** (example values):
+**UART log format**:
 
-```text
-SMARTGATE READY | 24/11/2026 09:00:00
-09:15:20 ID=1001 ENTRY | INSIDE=01
-10:30:30 ID=1001 EXIT | DURATION=01:15:10 | INSIDE=00
-10:40:00 EINT1 ADMIN REQUEST
-10:40:05 AUTHENTICATION SUCCESS
-RTC OLD:24/11/2026 10:40:30 tue
-RTC NEW:24/11/2026 10:45:00 tue
+SMARTGATE READY | 12/12/2026 10:09:12
+10:09:23 EINT1 ADMIN REQUEST
+10:09:34 AUTHENTICATION SUCCESS
 ADMIN SESSION CLOSED
-```
+10:09:39 EINT1 ADMIN REQUEST
+10:09:46 AUTHENTICATION SUCCESS
+ADMIN SESSION CLOSED
+10:09:56 ID=2001INVALID ID ACCESS DENIED
+10:10:25 ID=1001 ENTRY | INSIDE=01
+10:10:33 ID=1001 ENTRY REJECTED | ALREADY INSIDE
+10:10:40 ID=1002 ENTRY | INSIDE=02
+10:11:07 ID=1001 EXIT | DURATION=00:00:43 | INSIDE=01
+10:11:20 ID=1002 EXIT | DURATION=00:00:40 | INSIDE=00
+10:11:29 EINT1 ADMIN REQUEST
+10:11:31 AUTHENTICATION FAILED (1/3)
+ADMIN SESSION CLOSED
+10:11:43 AUTHENTICATION FAILED (2/3)
+ADMIN SESSION CLOSED
+10:11:52 AUTHENTICATION FAILED (3/3)
+10:11:53 ADMIN LOCKED FOR 30 S
 
 ## Design decisions
 
@@ -135,8 +145,8 @@ ADMIN SESSION CLOSED
 
 ```text
 smartgate-lpc2148/
-├── Keilproject/      Source code
-├── CircuitDetails/   Circuit, block diagram, pins and components
+├── project/      Source code
+├── Circuit details/   Circuit, block diagram, pins and components
 ├── Proteus/          Simulation file
 ├── Images/           Hardware photos
 └── README.md
@@ -177,4 +187,16 @@ The fixed password is for demonstration only and is not suitable for real securi
 
 ## Author
 
-**YOUR NAME** · Embedded Systems · [GitHub](https://github.com/YOUR-USERNAME)
+**Sirikonda Sanjana** · Embedded Systems · 
+*Project:* SmartGate – Authorized Visitor Management System with Password-Protected RTC Configuration
+
+*Microcontroller:* ARM7 LPC2148
+
+*Programming Language:* Embedded C
+
+*Development Tools:* Keil µVision and Proteus
+
+*GitHub Profile:* https://github.com/SanjanaSirikonda
+
+*Project Repository:* [SmartGate-Visitor-Management-System]
+[GitHub](https://github.com/YOUR-USERNAME)
