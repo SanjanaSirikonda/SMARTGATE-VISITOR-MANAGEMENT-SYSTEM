@@ -130,6 +130,7 @@ These photos show the main checks working on the board: a valid entry, an exit w
   </tr>
 </table>
 </details>
+
 ---
 
 ## 🧩 System architecture
