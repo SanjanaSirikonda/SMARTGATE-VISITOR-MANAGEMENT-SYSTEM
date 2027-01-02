@@ -14,13 +14,13 @@ LPC2148 (ARM7) visitor management system in Embedded C. Validates visitor IDs fr
 **Checks every visitor ID, records every entry and exit, and always knows how many people are inside.**
 
 <a href="#-highlights">Highlights</a> •
-<a href="#-project-in-action">Project in action</a> •
+<a href="#-hardware-results">Hardware results</a> •
 <a href="#-system-architecture">System architecture</a> •
 <a href="#-how-it-works">How it works</a> •
 <a href="#-uart-log">UART log</a> •
 <a href="#-proteus-simulation">Simulation</a> •
 <a href="#-build-and-run">Build</a> •
-<a href="#-project-outcomes">Outcomes</a> •
+<a href="#-project-outcomes">Outcomes</a>
 
 </div>
 
@@ -64,8 +64,28 @@ The LCD shows the clock, messages and number of visitors inside. Every event is 
 ### Hardware setup
 
 <img width="1296" height="728" alt="Hardware setup" src="https://github.com/user-attachments/assets/0fa30d2d-40b1-4101-bdea-c6bc1d4713f4" />
-### Visitor screens
 
+### Key results
+
+These photos show the main checks working on the board: a valid entry, an exit with its duration, a rejected ID, the administrator menu, the login lockout and the clock protection.
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/09c89832-3877-4d03-9fed-c1f155aedf25" width="260" alt="Entry success"/><br/><b>Entry success</b></td>
+    <td><img src="https://github.com/user-attachments/assets/03b71236-83d6-4cd3-8168-5926b80db54b" width="260" alt="Exit success with duration"/><br/><b>Exit success with duration</b></td>
+    <td><img src="https://github.com/user-attachments/assets/4320d329-95a8-4821-939a-17535413f8bb" width="260" alt="Invalid ID, access denied"/><br/><b>Invalid ID, access denied</b></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/ca100942-1b42-4c25-8854-f7d174385979" width="260" alt="Administrator menu"/><br/><b>Administrator menu</b></td>
+    <td><img src="https://github.com/user-attachments/assets/ee7d76e6-ad3f-4c17-9073-3dd5e5b3ef5a" width="260" alt="Login locked after three attempts"/><br/><b>Login locked after three attempts</b></td>
+    <td><img src="https://github.com/user-attachments/assets/7d93c91e-539b-4c74-a546-bb3014e18118" width="260" alt="Clock edit blocked while occupied"/><br/><b>Clock edit blocked while occupied</b></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More visitor screens </b></summary>
+<br/>
+  
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/d07bcd00-45de-495a-b2d5-16a850e15faa" width="260" alt="System ready"/><br/><b>System ready</b></td>
@@ -84,7 +104,11 @@ The LCD shows the clock, messages and number of visitors inside. Every event is 
   </tr>
 </table>
 
-### Administrator screens
+</details>
+
+<details>
+<summary><b>More administrator screens </b></summary>
+<br/>
 
 <table>
   <tr>
@@ -105,7 +129,7 @@ The LCD shows the clock, messages and number of visitors inside. Every event is 
     <td><img src="https://github.com/user-attachments/assets/7d93c91e-539b-4c74-a546-bb3014e18118" width="260" /><br/><b>Clock edit blocked while occupied</b></td>
   </tr>
 </table>
-
+</details>
 ---
 
 ## 🧩 System architecture
