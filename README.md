@@ -64,22 +64,23 @@ The LCD shows the clock, messages and number of visitors inside. Every event is 
 ### Hardware setup
 
 <img width="1296" height="728" alt="Hardware setup" src="https://github.com/user-attachments/assets/0fa30d2d-40b1-4101-bdea-c6bc1d4713f4" />
-
 ### Visitor screens
+
 <table>
   <tr>
-    <td><img  src="https://github.com/user-attachments/assets/d07bcd00-45de-495a-b2d5-16a850e15faa" width= "260" /><br/><b>System ready</b></td>
-    <td><img src="https://github.com/user-attachments/assets/379120f1-e08b-43f7-8a25-ba96df92ac54" width= "260" /><br/><b>Home Screen</b></td>
-    <td><img src="https://github.com/user-attachments/assets/b8248aaf-9160-4cde-b1a5-cf9168d54d2a" width="260"/><br/><b>Entering the visitor ID</b></td>
+    <td><img src="https://github.com/user-attachments/assets/d07bcd00-45de-495a-b2d5-16a850e15faa" width="260" alt="System ready"/><br/><b>System ready</b></td>
+    <td><img src="https://github.com/user-attachments/assets/379120f1-e08b-43f7-8a25-ba96df92ac54" width="260" alt="Home screen"/><br/><b>Home screen</b></td>
+    <td><img src="https://github.com/user-attachments/assets/b8248aaf-9160-4cde-b1a5-cf9168d54d2a" width="260" alt="Entering the visitor ID"/><br/><b>Entering the visitor ID</b></td>
   </tr>
   <tr>
-    <td><img  src="https://github.com/user-attachments/assets/09c89832-3877-4d03-9fed-c1f155aedf25" width="260" /><br/><b>Entry Success</b></td>
-    <td><img src="https://github.com/user-attachments/assets/e7881c74-2b1e-4356-8b20-8e04872985ca" width="260" /><br/><b>Entering the ID to exit</b></td>
-    <td><img src="https://github.com/user-attachments/assets/03b71236-83d6-4cd3-8168-5926b80db54b" width="260" /><br/><b>Exit Success with Duration</b></td>
+    <td><img src="https://github.com/user-attachments/assets/09c89832-3877-4d03-9fed-c1f155aedf25" width="260" alt="Entry success"/><br/><b>Entry success</b></td>
+    <td><img src="https://github.com/user-attachments/assets/e7881c74-2b1e-4356-8b20-8e04872985ca" width="260" alt="Entering the ID to exit"/><br/><b>Entering the ID to exit</b></td>
+    <td><img src="https://github.com/user-attachments/assets/03b71236-83d6-4cd3-8168-5926b80db54b" width="260" alt="Exit success with duration"/><br/><b>Exit success with duration</b></td>
   </tr>
-    <td><img src="https://github.com/user-attachments/assets/417c39ca-4f8a-4d85-a067-61ade0021e4f"width="260" /><br/><b>Session Timeout after 60 seconds</b></td>
-    <td><img src="https://github.com/user-attachments/assets/c25042b0-b5a7-484a-952e-04f895f6b8ca" width="260" /><br/><b>Entry rejected,already inside</b></td>
-    <td> /><img src="https://github.com/user-attachments/assets/4320d329-95a8-4821-939a-17535413f8bb" width="260" /><br/><b>Invalid id access denied</b></td>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/417c39ca-4f8a-4d85-a067-61ade0021e4f" width="260" alt="Session timeout after 60 seconds"/><br/><b>Session timeout after 60 seconds</b></td>
+    <td><img src="https://github.com/user-attachments/assets/c25042b0-b5a7-484a-952e-04f895f6b8ca" width="260" alt="Entry rejected, already inside"/><br/><b>Entry rejected, already inside</b></td>
+    <td><img src="https://github.com/user-attachments/assets/4320d329-95a8-4821-939a-17535413f8bb" width="260" alt="Invalid ID, access denied"/><br/><b>Invalid ID, access denied</b></td>
   </tr>
 </table>
 
@@ -89,7 +90,7 @@ The LCD shows the clock, messages and number of visitors inside. Every event is 
   <tr>
     <td><img src="https://github.com/user-attachments/assets/0d375d94-7093-4b88-bf36-a4c7d92b1dcc" width="260" /><br/><b>Masked admin password</b></td>
     <td><img src="https://github.com/user-attachments/assets/163dbb05-370f-40cd-9dbe-ac4e42d32511" width="260" /><br/><b>Wrong password, tries left</b></td>
-    <td><img src="https://github.com/user-attachments/assets/ee7d76e6-ad3f-4c17-9073-3dd5e5b3ef5a" /><br/><b>Login locked after three attempts</b></td>
+    <td><img src="https://github.com/user-attachments/assets/ee7d76e6-ad3f-4c17-9073-3dd5e5b3ef5a" width="260" /><br/><b>Login locked after three attempts</b></td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/ca100942-1b42-4c25-8854-f7d174385979" width="260" />
@@ -280,7 +281,7 @@ SMARTGATE-VISITOR-MANAGEMENT-SYSTEM/
 
 1. Clone the repository:
    ```bash
-  https://github.com/SanjanaSirikonda/SMARTGATE-VISITOR-MANAGEMENT-SYSTEM.git
+   git clone https://github.com/SanjanaSirikonda/SMARTGATE-VISITOR-MANAGEMENT-SYSTEM.git
    ```
 2. In Keil µVision, create a project for the **LPC2148** and accept the default `Startup.s`.
 3. Add all the `.c` files from `project`.
