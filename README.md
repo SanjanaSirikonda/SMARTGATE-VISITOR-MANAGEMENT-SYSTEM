@@ -267,8 +267,8 @@ More details: [Pin Connections](Circuit%20details/Pin_Connections.md) • [Compo
 
 <img src="https://github.com/user-attachments/assets/3cb73c11-0e39-45d7-899f-68d1acc5fbe2" width="760" />
 
-1. Open `smartGate.DSN` from the [`Proteus`](Proteus) folder.
-2. Double-click the microcontroller and select `smartGate.hex` as the program file.
+1. Open `smartgate.DSN` from the [`Proteus`](Proteus) folder.
+2. Double-click the microcontroller and select `smartgate.hex` as the program file.
 3. Press Play.
 
 **Keypad in Proteus:** press `7` `8` `9` for 1, 2, 3 and `1` `2` `3` for 7, 8, 9. `ON/C` is `*`, `=` is `#` and `+` is `D`.
