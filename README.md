@@ -1,6 +1,5 @@
 # SMARTGATE-VISITOR-MANAGEMENT-SYSTEM
 LPC2148 (ARM7) visitor management system in Embedded C. Validates visitor IDs from a keypad, logs entry and exit with RTC timestamps, tracks occupancy and visit duration, and protects clock settings with an admin password. Uses LCD, UART and EINT1
-# SmartGate: Visitor Management System
 
 <div align="center">
 
@@ -60,12 +59,13 @@ The LCD shows the clock, messages and number of visitors inside. Every event is 
 
 ---
 
-## 🎬 Project in action
+## 📸 Hardware results
 
-<br/><b>Hardware setup</b>
+### Hardware setup
+
 <img width="1296" height="728" alt="Hardware setup" src="https://github.com/user-attachments/assets/0fa30d2d-40b1-4101-bdea-c6bc1d4713f4" />
 
-
+### Visitor screens
 <table>
   <tr>
     <td><img  src="https://github.com/user-attachments/assets/d07bcd00-45de-495a-b2d5-16a850e15faa" width= "260" /><br/><b>System ready</b></td>
@@ -77,9 +77,9 @@ The LCD shows the clock, messages and number of visitors inside. Every event is 
     <td><img src="https://github.com/user-attachments/assets/e7881c74-2b1e-4356-8b20-8e04872985ca" width="260" /><br/><b>Entering the ID to exit</b></td>
     <td><img src="https://github.com/user-attachments/assets/03b71236-83d6-4cd3-8168-5926b80db54b" width="260" /><br/><b>Exit Success with Duration</b></td>
   </tr>
-    <td><img src="https://github.com/user-attachments/assets/417c39ca-4f8a-4d85-a067-61ade0021e4f"width="260" /><br/><b>Session Timeout after 60 sec</b></td>
-    <td><img src="https://github.com/user-attachments/assets/c25042b0-b5a7-484a-952e-04f895f6b8ca" width="260" /><br/><b>Entry rejected already inside</b></td>
-    <td> /><img src="https://github.com/user-attachments/assets/4320d329-95a8-4821-939a-17535413f8bb" width="260" /><br/><b>Invalid id Entry denied</b></td>
+    <td><img src="https://github.com/user-attachments/assets/417c39ca-4f8a-4d85-a067-61ade0021e4f"width="260" /><br/><b>Session Timeout after 60 seconds</b></td>
+    <td><img src="https://github.com/user-attachments/assets/c25042b0-b5a7-484a-952e-04f895f6b8ca" width="260" /><br/><b>Entry rejected,already inside</b></td>
+    <td> /><img src="https://github.com/user-attachments/assets/4320d329-95a8-4821-939a-17535413f8bb" width="260" /><br/><b>Invalid id access denied</b></td>
   </tr>
 </table>
 
@@ -193,7 +193,7 @@ flowchart LR
 
 ## 📟 UART log
 
-Every event reaches the PC with its time. Example session:
+Log captured from the PC terminal ([full file](Project/TerminalLog.txt)):
 
 ```text
 SMARTGATE READY | 12/12/2026 10:09:12
@@ -233,7 +233,7 @@ ADMIN SESSION CLOSED
 | Keypad rows | P1.16 to P1.19 | Outputs |
 | Keypad columns | P1.20 to P1.23 | Inputs |
 
-More details: [Circuit Diagram](CircuitDetails/Circuit_Diagram.png) • [Pin Connections](CircuitDetails/Pin_Connections.md) • [Components List](CircuitDetails/Components_List.md)
+More details: [Pin Connections](Circuit%20details/Pin_Connections.md) • [Components List](Circuit%20details/Components_List.md)
 
 ---
 
@@ -252,8 +252,8 @@ On the simulated keypad, `ON/C` is `*`, `=` is `#` and `+` is `D`.
 ## 💻 Firmware structure
 
 ```text
-smartgate-lpc2148/
-├── Keilproject/
+SMARTGATE-VISITOR-MANAGEMENT-SYSTEM/
+├── Project/
 │   ├── smartgate.c      Main loop and screen states
 │   ├── visitors.c/h     Entry, exit, occupancy and duration
 │   ├── menu.c/h         Administrator login, lockout, clock editing
@@ -266,8 +266,9 @@ smartgate-lpc2148/
 │   ├── keypad.c/h       4x4 keypad driver
 │   ├── gpio.c/h         Entry and exit switches
 │   ├── delay.c/h        Software delays
-│   └── types.h, defines.h
-├── CircuitDetails/      Circuit, block diagram, pins, components
+│   ├── types.h, defines.h
+│   └── TerminalLog.txt  UART log from a real session
+├── Circuit details/     Block diagram, pins, components
 ├── Proteus/             Simulation files
 ├── Images/              Photos
 └── README.md
