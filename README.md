@@ -21,7 +21,7 @@ LPC2148 (ARM7) visitor management system in Embedded C. Validates visitor IDs fr
 <a href="#-uart-log">UART log</a> •
 <a href="#-proteus-simulation">Simulation</a> •
 <a href="#-build-and-run">Build</a> •
-<a href="#-project-outcomes">Outcomes</a>
+<a href="#-project-outcomes">Outcomes</a> •
 
 </div>
 
@@ -68,15 +68,40 @@ The LCD shows the clock, messages and number of visitors inside. Every event is 
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/3155a00a-9d5c-4a22-8a49-afe69a6b5c65 width="260" /><br/><b>System ready</b></td>
-    <td><img src="https://github.com/user-attachments/assets/379120f1-e08b-43f7-8a25-ba96df92ac54 width="260" /><br/><b>Home Screen</b></td>
-    <td><img src="https://github.com/user-attachments/assets/c25b8944-0192-499d-8fe5-e1299c2bd4e5 width="260" />
-<br/><b>Entering the visitor ID</b></td>
+    <td><img  src="https://github.com/user-attachments/assets/d07bcd00-45de-495a-b2d5-16a850e15faa" width= "260" /><br/><b>System ready</b></td>
+    <td><img src="https://github.com/user-attachments/assets/379120f1-e08b-43f7-8a25-ba96df92ac54" width= "260" /><br/><b>Home Screen</b></td>
+    <td><img src="https://github.com/user-attachments/assets/b8248aaf-9160-4cde-b1a5-cf9168d54d2a" width="260"/><br/><b>Entering the visitor ID</b></td>
   </tr>
   <tr>
-    <td><img src="Images/invalid_id.jpg" width="260" alt="LCD showing INVALID ID and ACCESS DENIED"/><br/><b>Unknown ID rejected</b></td>
-    <td><img src="Images/admin_menu.jpg" width="260" alt="LCD showing the administrator menu"/><br/><b>Administrator menu</b></td>
-    <td><img src="Images/rtc_edit_denied.jpg" width="260" alt="LCD showing RTC EDIT DENIED"/><br/><b>Clock edit blocked while occupied</b></td>
+    <td><img  src="https://github.com/user-attachments/assets/09c89832-3877-4d03-9fed-c1f155aedf25" width="260" /><br/><b>Entry Success</b></td>
+    <td><img src="https://github.com/user-attachments/assets/e7881c74-2b1e-4356-8b20-8e04872985ca" width="260" /><br/><b>Entering the ID to exit</b></td>
+    <td><img src="https://github.com/user-attachments/assets/03b71236-83d6-4cd3-8168-5926b80db54b" width="260" /><br/><b>Exit Success with Duration</b></td>
+  </tr>
+    <td><img src="https://github.com/user-attachments/assets/417c39ca-4f8a-4d85-a067-61ade0021e4f"width="260" /><br/><b>Session Timeout after 60 sec</b></td>
+    <td><img src="https://github.com/user-attachments/assets/c25042b0-b5a7-484a-952e-04f895f6b8ca" width="260" /><br/><b>Entry rejected already inside</b></td>
+    <td> /><img src="https://github.com/user-attachments/assets/4320d329-95a8-4821-939a-17535413f8bb" width="260" /><br/><b>Invalid id Entry denied</b></td>
+  </tr>
+</table>
+
+### Administrator screens
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/0d375d94-7093-4b88-bf36-a4c7d92b1dcc" width="260" /><br/><b>Masked admin password</b></td>
+    <td><img src="https://github.com/user-attachments/assets/163dbb05-370f-40cd-9dbe-ac4e42d32511" width="260" /><br/><b>Wrong password, tries left</b></td>
+    <td><img src="https://github.com/user-attachments/assets/ee7d76e6-ad3f-4c17-9073-3dd5e5b3ef5a" /><br/><b>Login locked after three attempts</b></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/ca100942-1b42-4c25-8854-f7d174385979" width="260" />
+<br/><b>Administrator menu</b></td>
+    <td><br/><img src="https://github.com/user-attachments/assets/3879fbef-2a7f-43ae-b39c-d0343a824c4e" width="260" />
+<b>Time configuration</b></td>
+    <td><img src="https://github.com/user-attachments/assets/e1b7eed2-950f-41e1-b11f-e56b504e1fc8" width="260" />
+<br/><b>RTC updated</b></td>
+  </tr>
+    <tr>
+    <td><img src="https://github.com/user-attachments/assets/1f3327f3-2ca7-40d4-810f-d8d7ee0a7a37" width="260" /><br/><b>Occupancy in Home Screen</b></td> 
+    <td><img src="https://github.com/user-attachments/assets/7d93c91e-539b-4c74-a546-bb3014e18118" width="260" /><br/><b>Clock edit blocked while occupied</b></td>
   </tr>
 </table>
 
