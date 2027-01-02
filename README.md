@@ -70,7 +70,8 @@ The LCD shows the clock, messages and number of visitors inside. Every event is 
   <tr>
     <td><img src="https://github.com/user-attachments/assets/3155a00a-9d5c-4a22-8a49-afe69a6b5c65 width="260" /><br/><b>System ready</b></td>
     <td><img src="https://github.com/user-attachments/assets/379120f1-e08b-43f7-8a25-ba96df92ac54 width="260" /><br/><b>Home Screen</b></td>
-    <td><img src="Images/exit_success.jpg" width="260" alt="LCD showing a successful exit with its duration"/><br/><b>Exit with visit duration</b></td>
+    <td><img src="https://github.com/user-attachments/assets/c25b8944-0192-499d-8fe5-e1299c2bd4e5 width="260" />
+<br/><b>Entering the visitor ID</b></td>
   </tr>
   <tr>
     <td><img src="Images/invalid_id.jpg" width="260" alt="LCD showing INVALID ID and ACCESS DENIED"/><br/><b>Unknown ID rejected</b></td>
@@ -253,7 +254,7 @@ smartgate-lpc2148/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/smartgate-lpc2148.git
+  https://github.com/SanjanaSirikonda/SMARTGATE-VISITOR-MANAGEMENT-SYSTEM.git
    ```
 2. In Keil µVision, create a project for the **LPC2148** and accept the default `Startup.s`.
 3. Add all the `.c` files from `project`.
