@@ -378,7 +378,7 @@ LogTime();// Log the current RTC time.
 UART0_TxStr("INVALID DAY-RTC NOT CHANGED\r\n"); // Transmit the invalid weekday event through UART.
 delay_ms(3000);// Keep the error message visible for 3 seconds.
 }
-if(!OccupancyZero())
+if(!OccupancyZero()) // Allow time editing only when no visitors are inside.
 return READ_OK;
 LogOld();// Log the previous RTC date and time.
 SetRTCDay(b[0]);// Update the RTC weekday with the entered value.
