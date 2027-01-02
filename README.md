@@ -267,11 +267,11 @@ More details: [Pin Connections](Circuit%20details/Pin_Connections.md) • [Compo
 
 <img src="https://github.com/user-attachments/assets/3cb73c11-0e39-45d7-899f-68d1acc5fbe2" width="760" />
 
-1. Open `SmartGate.DSN` from the [`Proteus`](Proteus) folder.
-2. Double-click the microcontroller and select `SmartGate.hex` as the program file.
+1. Open `smartGate.DSN` from the [`Proteus`](Proteus) folder.
+2. Double-click the microcontroller and select `smartGate.hex` as the program file.
 3. Press Play.
 
-On the simulated keypad, `ON/C` is `*`, `=` is `#` and `+` is `D`.
+**Keypad in Proteus:** press `7` `8` `9` for 1, 2, 3 and `1` `2` `3` for 7, 8, 9. `ON/C` is `*`, `=` is `#` and `+` is `D`.
 
 ---
 
@@ -309,7 +309,7 @@ SMARTGATE-VISITOR-MANAGEMENT-SYSTEM/
    git clone https://github.com/SanjanaSirikonda/SMARTGATE-VISITOR-MANAGEMENT-SYSTEM.git
    ```
 2. In Keil µVision, create a project for the **LPC2148** and accept the default `Startup.s`.
-3. Add all the `.c` files from `project`.
+3. Add all the `.c` files from `Project`.
 4. Set the clock to CCLK 60 MHz and PCLK 15 MHz (12 MHz crystal).
 5. Build the project, create the HEX file and load it onto the board.
 6. Open a serial terminal at 9600 baud, 8N1.
@@ -367,22 +367,13 @@ SMARTGATE-VISITOR-MANAGEMENT-SYSTEM/
 
 ---
 
----
+## 👤 Author
 
-  
-### 👤 Author
+**Sirikonda Sanjana** • Embedded Systems project
 
-**Sirikonda Sanjana** · Embedded Systems project · 
-*Project:* SmartGate – Authorized Visitor Management System with Password-Protected RTC Configuration
-
-*Microcontroller:* ARM7 LPC2148
-
-*Programming Language:* Embedded C
-
-*Development Tools:* Keil µVision and Proteus
-
-*GitHub Profile:*[@Sanjana Sirikonda](https://github.com/SanjanaSirikonda)
-
-*Project Repository:* [SmartGate-Visitor-Management-System]
-(https://github.com/SanjanaSirikonda/SMARTGATE-VISITOR-MANAGEMENT-SYSTEM)
-
+- **Project:** SmartGate – Authorized Visitor Management System with Password-Protected RTC Configuration
+- **Microcontroller:** ARM7 LPC2148
+- **Programming language:** Embedded C
+- **Development tools:** Keil µVision and Proteus
+- **GitHub profile:** [@SanjanaSirikonda](https://github.com/SanjanaSirikonda)
+- **Project repository:** [SMARTGATE-VISITOR-MANAGEMENT-SYSTEM](https://github.com/SanjanaSirikonda/SMARTGATE-VISITOR-MANAGEMENT-SYSTEM)
